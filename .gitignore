@@ -1,0 +1,11 @@
+# PBO compiled output
+*.pbo
+*.biab
+
+# OS files
+Thumbs.db
+Desktop.ini
+
+# Editor temp files
+*~
+*.bak
